@@ -1,0 +1,58 @@
+{
+  "identity": {
+    "name": {
+      "value": "Vincenzo",
+      "updated": "2026-06-27"
+    },
+    "age": {
+      "value": "22",
+      "updated": "2026-06-27"
+    },
+    "country": {
+      "value": "Italy",
+      "updated": "2026-06-27"
+    },
+    "nationality": {
+      "value": "Italian",
+      "updated": "2026-06-27"
+    },
+    "language": {
+      "value": "Italian",
+      "updated": "2026-06-27"
+    }
+  },
+  "preferences": {
+    "language": {
+      "value": "Italian",
+      "updated": "2026-06-27"
+    },
+    "favorite_color": {
+      "value": "blue",
+      "updated": "2026-06-27"
+    }
+  },
+  "projects": {
+    "mark_xxv": {
+      "value": "JARVIS-like AI assistant",
+      "updated": "2026-06-27"
+    }
+  },
+  "relationships": {
+    "friend_andrea_weng": {
+      "value": "compagno della vita",
+      "updated": "2026-06-27"
+    }
+  },
+  "wishes": {
+    "buy_guitar": {
+      "value": "wants an acoustic guitar",
+      "updated": "2026-06-27"
+    }
+  },
+  "notes": {
+    "works_at_night": {
+      "value": "usually active late at night",
+      "updated": "2026-06-27"
+    }
+  }
+}
